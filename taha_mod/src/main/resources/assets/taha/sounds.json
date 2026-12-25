@@ -1,8 +1,0 @@
-{
-  "ben_gelemem": {
-    "sounds": [ { "name": "taha:ben_gelemem", "stream": false } ]
-  },
-  "compramos": {
-    "sounds": [ { "name": "taha:compramos", "stream": false } ]
-  }
-}
